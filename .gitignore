@@ -1,0 +1,6 @@
+bin/
+obj/
+preferences.json
+.env
+*.user
+.DS_Store
