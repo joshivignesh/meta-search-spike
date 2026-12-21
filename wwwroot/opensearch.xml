@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+  <ShortName>Meta Search</ShortName>
+  <Description>Family meta-search with source fusion and per-domain controls</Description>
+  <InputEncoding>UTF-8</InputEncoding>
+  <Url type="text/html" method="get" template="http://127.0.0.1:5081/?q={searchTerms}"/>
+  <Url type="application/opensearchdescription+xml" rel="self" template="http://127.0.0.1:5081/opensearch.xml"/>
+  <Query role="example" searchTerms="dotnet 10"/>
+</OpenSearchDescription>

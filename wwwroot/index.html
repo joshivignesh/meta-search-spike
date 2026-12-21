@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="search" type="application/opensearchdescription+xml" href="/opensearch.xml" title="Meta Search">
 <title>Meta Search Spike</title>
 <style>
   :root { color-scheme: light dark; --fg:#16181d; --muted:#656b76; --line:#dfe2e8; --accent:#3157d5; --card:#fff; --bg:#f6f7f9; }
@@ -128,6 +129,8 @@ async function loadPrefs() {
 
 $('searchForm').addEventListener('submit', e => { e.preventDefault(); search(); });
 $('refreshPrefs').addEventListener('click', loadPrefs);
+const initialQ = new URLSearchParams(location.search).get('q');
+if (initialQ) $('q').value = initialQ;
 search(); loadPrefs();
 </script>
 </body>
